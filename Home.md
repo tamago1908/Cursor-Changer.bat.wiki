@@ -1,6 +1,6 @@
 # Welcome to the cursor-changer.bat wiki!
 (I'd call it a wiki, but it's not that big of a deal...)
 
-### *If you want know why i make it, go to WHY*
+### *If you want know why i make it, go to [WHY](#WHY)*
 ### *If you want to understand how Batch works and its structure, go to How to works*
 ### *If you want to know why i keep making batch and the concept behind it, go to Concepts and Reasons*
