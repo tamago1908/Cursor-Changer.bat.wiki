@@ -7,4 +7,5 @@ Startup > detection of the presence of a configuration file and a first-time sta
 
 ## What are you using Code language?
 And the language used mainly within the batch process includes batch, of course, but not only that. powershell and vbs are also included. Currently, vbs code is on the decline and is being replaced entirely by powershell. (The reason is that vbs code has to generate a file to run, which conflicts with my goal of doing something sophisticated with only one batch process and without generating any dynamic files.)
+
 The powershell code is inevitably slower to execute, but that can't be helped.
