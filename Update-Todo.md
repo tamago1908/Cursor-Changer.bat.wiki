@@ -1,0 +1,29 @@
+## - **Todo list** -  
+**ver 1.13** 23 years? undecided  
+Add initial settings at first startup (set settings as user's choice, themes, etc.)  
+Remove unused or useless code to make it more readable.  
+Implement 2048  
+Stand-alone update functionality  
+Exit menu (Windows XP style)  
+Complete uninstall menu  
+
+**ver 1.14**  
+more better animations and counting the number of activations using setx and a better calculator  
+
+**ver 1.15**  
+Easy to understand with colors! tutorial and more advanced dogcheck (implement features like sam check)  
+
+**ver 1.16**  
+better first time startup message and new UI  
+
+**ver 1.17**  
+more settings and better stable programs  
+
+**ver 1.18**  
+custom cursor set function  
+
+**ver 1.19**  
+addition of games and refactoring of the whole program.  
+
+***ver 1.20 (2.0)***  
+.....???  
