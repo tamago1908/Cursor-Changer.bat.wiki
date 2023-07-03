@@ -1,5 +1,6 @@
 # WHY?
- 
-There is no deep reason.
-It's just that BATCH, which I started as a way to learn programming, has somehow grown so big, hmmm. I guess it is a sense of responsibility rather than inevitability.
-At least, I myself am glad that I have continued to make this BATCH, and now I am a little proud of it.
+The main reason for creating this batch initially was that when using **Winaero Tweaker**, changing settings related to the theme resets all cursors, and it is a hassle to undo the changes, so I intended to automate this process. In fact, it helped a bit.  
+but It's just that BATCH, which I started as a way to learn programming, has somehow grown so big, hmmm. I guess it is a sense of responsibility rather than inevitability.
+At least, I myself am glad that I have continued to make this BATCH, and now I am a little proud of it.  
+Moreover, thanks to the continuous creation of Cursor Changer, all programming languages require have also developed a way of thinking that is more than just necessary for all programming languages, and above all, it has made me want to create something that goes beyond the various other works that have been created in batch, like such as calculators and operating systems.  
+This is a point that I am personally glad that I have continued to create. Well, there is no reason to continue using legacy and minor languages like windows batch. Besides, I feel like it's kind of hard to introduce it to my friends and stuff but Anyway... I think its can't be helped.
