@@ -1,4 +1,6 @@
 ## - **Todo list** -  
+> This page shows future updates planned for Cursor Changer. Not all of the items listed here may be implemented, or may be subject to change.
+## 
 **ver 1.13** 23 years? undecided  
 Add initial settings at first startup (set settings as user's choice, themes, etc.)  
 Remove unused or useless code to make it more readable.  
@@ -26,4 +28,4 @@ custom cursor set function
 addition of games and refactoring of the whole program.  
 
 ***ver 1.20 (2.0)***  
-.....???  
+*.....???*  
