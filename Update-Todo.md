@@ -3,11 +3,13 @@
 ## 
 **ver 1.13** 23 years? undecided  
 Add initial settings at first startup (set settings as user's choice, themes, etc.)  
-Remove unused or useless code to make it more readable.  
-Implement 2048  
-Stand-alone update functionality  
+Remove unused or useless code and add more comments to make it more readable.  
+Implement gui 2048 game with powershell  
+Stand-alone update function and more function in bat version  
 Exit menu (Windows XP style)  
 Complete uninstall menu  
+New Ui Calculator  
+
 
 **ver 1.14**  
 more better animations and counting the number of activations using setx and a better calculator  
