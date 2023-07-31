@@ -44,3 +44,18 @@ ___
 - *tbh i dont remenber what i fix it.*
 > It took me 6 months to make this update!!! so I feel like I wanna skipping a version like one or two tbh though
 ___
+
+## - **1.12 beta updates**  
+### - 1.12β10 (beta major update)  
+#### added :  
+- **English translation!**
+#### fixed :  
+- *some bugs*  
+___
+### - 1.12β9 (beta major update) 
+#### chenged :  
+- *settingloader code Improvements. (It is now more stable and starts up about 1.5 times faster.)*
+- *Added description about ctrl in settings*
+#### fixed :
+- ***Fixed all bugs*** *on the issues*
+___
