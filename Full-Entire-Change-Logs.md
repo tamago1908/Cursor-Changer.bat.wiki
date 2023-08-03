@@ -59,3 +59,7 @@ ___
 #### fixed :
 - ***Fixed all bugs*** *on the issues*
 ___
+### - 1.12β8b (minor update) 🔥
+#### chenged :
+- *First publish! yay*
+___
