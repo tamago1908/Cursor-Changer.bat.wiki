@@ -1,6 +1,6 @@
 ## - **Entire Chenge logs** -
 
-### - 1.13β1 build 45.5 (Hotfix version) 🔥
+### - 1.13β1 build 45.5 (Hotfix version) 
 #### Chenged :
 - *Main menu and Typos Warning Variable and lavel name*
 - *Setting category names*
@@ -59,7 +59,7 @@ ___
 #### fixed :
 - ***Fixed all bugs*** *on the issues*
 ___
-### - 1.12β8b (minor update) 🔥
+### - 1.12β8b (minor update) 
 #### chenged :
 - *First publish! yay*
 ___
