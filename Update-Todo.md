@@ -9,6 +9,8 @@ Stand-alone update function and more function in bat version
 Exit menu (Windows XP style)  
 Complete uninstall menu  
 New Ui Calculator  
+Better Error exception handling (BSOD)  
+recovery mode and console
 
 
 **ver 1.14**  
@@ -30,4 +32,4 @@ custom cursor set function
 addition of games and refactoring of the whole program.  
 
 ***ver 1.20 (2.0)***  
-*.....???*  
+***Feature to destroy a computer and make it RIckroll every time it starts up💀💀💀***
