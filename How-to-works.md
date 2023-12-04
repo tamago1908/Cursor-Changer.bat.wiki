@@ -1,5 +1,5 @@
 ## How long batch?
-Currently, this batch (Cursor Changer) is built with a large amount of code that has been combined into a single batch. The number of lines of code continues to grow with each update, and currently stands at over 3,000 lines of code.
+Currently, this batch (Cursor Changer) is built with a large amount of code that has been combined into a single batch. The number of lines of code continues to grow with each update, and currently stands at over 5,000 lines of code.  
 Even the creator can no longer keep track of how it all works.
 
 At least, to summarize the process briefly,
