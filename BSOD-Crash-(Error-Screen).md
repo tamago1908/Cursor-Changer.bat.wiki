@@ -13,9 +13,10 @@ The developer, tamago_1908, will not provide support if any changes have been ma
 # Recovery Menu
 You can also enter the recovery menu after a crash. In that menu, you can choose from four options to perform the recovery operation.  
 1 : Reboot  
-2 : Initialize setting
+2 : Initialize setting  
 3 : Recovery Console  
 4 : Exit  
 1 restarts Cursor Changer. This is basically what is recommended and works well in most cases.  
 2 restores the settings to their default values.  
 3 enter the Recovery Console. In the recovery console, all the commands for debugging purposes available in the main menu are available, and if used properly, will bypass the recovery menu.  
+4 exit from Recovery Menu. In other words, just shutdown.
