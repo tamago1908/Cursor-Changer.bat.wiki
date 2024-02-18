@@ -1,7 +1,7 @@
 ## - **Todo list** -  
 > This page shows future updates planned for Cursor Changer. Not all of the items listed here may be implemented, or may be subject to change.
 ## 
-**ver 1.13** 23 years? undecided  
+**ver 1.13** 24 years? undecided  
 Add initial settings at first startup (set settings as user's choice, themes, etc.)  
 Remove unused or useless code and add more comments to make it more readable.  
 Implement gui 2048 game with powershell  
