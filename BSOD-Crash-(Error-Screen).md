@@ -7,6 +7,10 @@ This does not happen in most cases, but it can happen if the user performs some 
 # What should I do?
 As indicated in the message that appears when a crash occurs, please review your security software and environment. After checking for availability of updates, etc., try again where the error occurred and the procedure.  
 If the error still occurs in that particular location or procedure, please report it in the issue.  
+I recommend that you include the following information when reporting on an issue :  
+Where the error occurred (for example, main menu, settings, when uninstalling, etc.)  
+Error ID (like 1, or 2)  
+
 However, please make sure that you have not modified Cursor Changer.bat when reporting the issue.  
 The developer, tamago_1908, will not provide support if any changes have been made to the batch.  
 
