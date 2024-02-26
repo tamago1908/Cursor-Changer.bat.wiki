@@ -1,8 +1,13 @@
 # What is this?
-This is the screen that appears when Cursor Changer.bat crashes for some reason.  
-Specifically, an unexpected exit /b, a syntax error, or some mistake by the developer.  
+This is the screen that appears **when Cursor Changer.bat crashes for some reason**.  
+Specifically, an unexpected exit /b, a syntax error, or some *mistake by the developer (tamago_1908)*.  
 In most windows batches, when an error occurs, the batch stops quickly and the cmd is closed, but Cursor Changer.bat prevents this and allows troubleshooting.  
 This does not happen in most cases, but it can happen if the user performs some operation with the debugging functions available in batch.  
+
+The BSOD screen basically looks like this :   
+&nbsp;  
+<img src="https://github.com/tamago1908/Cursor-Changer.bat/blob/main/resource/Cursor%20Changer%201.13.b7%20bsod%20snpk.png?raw=true" width="650px">
+> well, it basically looks like a **Windows 10 BSOD** you know lol
 
 # What should I do?
 As indicated in the message that appears when a crash occurs, please review your security software and environment. After checking for availability of updates, etc., try again where the error occurred and the procedure.  
@@ -12,7 +17,7 @@ Where the error occurred (for example, main menu, settings, when uninstalling, e
 Error ID (like 1, or 2)  
 
 However, please make sure that you have not modified Cursor Changer.bat when reporting the issue.  
-The developer, tamago_1908, will not provide support if any changes have been made to the batch.  
+The developer, tamago_1908, will **not provide support if any changes have been made to the batch**.  
 
 # Recovery Menu
 You can also enter the recovery menu after a crash. In that menu, you can choose from four options to perform the recovery operation.  
