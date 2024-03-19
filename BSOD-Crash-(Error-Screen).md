@@ -6,7 +6,8 @@ This does not happen in most cases, but it can happen if the user performs some 
 
 The BSOD screen basically looks like this :   
 &nbsp;  
-<img src="https://github.com/tamago1908/Cursor-Changer.bat/blob/main/resource/Cursor%20Changer%201.13.b7%20bsod%20snpk.png?raw=true" width="650px">
+
+<img src="https://github.com/tamago1908/Cursor-Changer.bat/assets/134849551/593c9d85-6446-409d-b569-2ff70b4f7a7f" width="650px">
 > well, it basically looks like a **Windows 10 BSOD** you know lol
 
 # What should I do?
