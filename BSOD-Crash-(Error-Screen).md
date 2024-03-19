@@ -8,6 +8,7 @@ The BSOD screen basically looks like this :
 &nbsp;  
 
 <img src="https://github.com/tamago1908/Cursor-Changer.bat/assets/134849551/593c9d85-6446-409d-b569-2ff70b4f7a7f" width="650px">
+
 > well, it basically looks like a **Windows 10 BSOD** you know lol
 
 # What should I do?
