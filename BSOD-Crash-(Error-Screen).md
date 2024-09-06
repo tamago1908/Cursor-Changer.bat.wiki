@@ -7,7 +7,7 @@ This does not happen in most cases, but it can happen if the user performs some 
 The BSOD screen basically looks like this :   
 &nbsp;  
 
-<img src="https://github.com/tamago1908/Cursor-Changer.bat/assets/134849551/593c9d85-6446-409d-b569-2ff70b4f7a7f" width="650px">
+<img src="https://github.com/user-attachments/assets/4e9a0285-bc40-4806-bc44-af88012d996d" width="650px">
 
 > well, it basically looks like a **Windows 10 BSOD** you know lol
 
@@ -23,6 +23,11 @@ The developer, tamago_1908, will **not provide support if any changes have been 
 
 # Recovery Menu
 You can also enter the recovery menu after a crash. In that menu, you can choose from four options to perform the recovery operation.  
+
+<img src="https://github.com/user-attachments/assets/fb6e585a-96a0-48f8-8cf7-b3a6c20b3199" width="450px">  
+
+> Recovery Menu picture  
+
 1 : Reboot  
 2 : Initialize setting  
 3 : Recovery Console  
