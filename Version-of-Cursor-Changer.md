@@ -1,14 +1,20 @@
 # Version of Cursor Changer
-There are also several versions of Cursor Changer. Basically, there is a beta version and an Stable version.  
-For example, a version like 1.12 is the Stable version, while a version like 1.12 β1 (or 1.12.b1) is the beta version.  
-The difference between a beta version and an Stable version is primarily whether or not it is complete.  
-If it is an Stable version, that version is complete and will have fewer bugs and defects.  
-But if it is a beta version, it is the opposite of the Stable version and may have some bugs and defects. It is also possible that there may be unfinished features, etc. (However, at least releasing the product, this is unlikely to be the case you know.)  
+The versioning system of Cursor Changer follows the format:  
 
-But basically, I recommend using the Stable version. Of course, if you want the latest features and fixes, there is no problem with the beta version.  
-Also basically, **I do not support different versions of the Cursor Changer.**  
-and even if I do, **I'm only support the One previous version to the latest version, with including minor updates.**  
-> (For example, if the latest version is 1.13, then 1.12, etc. will be supported. if 1.14 is released, then 1.12 will not be supported. Minor updates are included in the latest version, so if there are 1.12, 1.12a, and 1.13, then 1.12a and 1.13 would be supported. The same applies to beta versions.)  
+`(Big).(Major).(Patch)`  
+For example, a version like `1.13a`. The `1` is the big number, which rarely changes. The `13` represents the major update number, which increases with each major update. The letter `a` represents the patch and indicates smaller updates or fixes.  
 
-Other minor updates are numbered in alphabetical order. (For example, minor update 1 for 1.12 would be 1.12a)  
-The same is true for both beta and Stable versions.  
+Patch numbers are represented by letters, where `a` means 1, `b` means 2, and so on. These patch numbers increase when smaller updates or bug fixes are released.  
+
+Additionally, Cursor Changer also has beta versions. These versions follow a format like this :  
+`(Big).(Major).b(Beta Major)`  
+For example, `1.13.b1`. Here, `b` stands for "Beta", and the `1` represents the major beta update number. If there are updates within the beta phase, the beta major number increases.  
+
+In Cursor Changer, beta versions are usually displayed as something like `1.13β1`. However, in the code, to avoid complexity, it's represented in the format `1.13.b1`.  
+
+A beta version means it's a pre-release of the next major update and is not fully complete. It’s newer than the previous official release but still in development. For example :  
+`1.13 > 1.13.b1 > 1.12`  
+
+Cursor Changer generally does not provide support for previous versions. Only the latest version at any given time is supported. If both 1.13 and 1.14 exist, only 1.14 will be supported. Similarly, if both 1.13 and 1.14.b1 exist, only 1.14.b1 will be supported.  
+
+However, since beta versions may contain bugs, issues, or unfinished features, it’s recommended to avoid using them if you're concerned about stability.  
