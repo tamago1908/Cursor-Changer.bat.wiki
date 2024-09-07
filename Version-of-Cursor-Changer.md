@@ -1,5 +1,5 @@
 # Version of Cursor Changer
-The versioning system of Cursor Changer follows the format:  
+The versioning system of Cursor Changer follows the format :  
 
 `(Big).(Major).(Patch)`  
 For example, a version like `1.13a`. The `1` is the big number, which rarely changes. The `13` represents the major update number, which increases with each major update. The letter `a` represents the patch and indicates smaller updates or fixes.  
