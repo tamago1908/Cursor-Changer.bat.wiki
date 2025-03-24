@@ -7,7 +7,7 @@ This does not happen in most cases, but it can happen if the user performs some 
 The BSOD screen basically looks like this :   
 &nbsp;  
 
-<img src="https://github.com/user-attachments/assets/4e9a0285-bc40-4806-bc44-af88012d996d" width="650px">
+<img src="https://github.com/user-attachments/assets/1d5ecb70-d194-4118-a1fe-edca5d34f935" width="650px">
 
 > well, it basically looks like a **Windows 10 BSOD** you know lol
 
@@ -24,15 +24,17 @@ The developer, tamago_1908, will **not provide support if any changes have been 
 # Recovery Menu
 You can also enter the recovery menu after a crash. In that menu, you can choose from four options to perform the recovery operation.  
 
-<img src="https://github.com/user-attachments/assets/fb6e585a-96a0-48f8-8cf7-b3a6c20b3199" width="450px">  
+<img src="https://github.com/user-attachments/assets/dd8e4388-ec7f-44fc-9eb4-313156bd862d" width="450px">  
 
 > Recovery Menu picture  
 
 1 : Reboot  
-2 : Initialize setting  
+2 : Wipe setting  
 3 : Recovery Console  
+5 : Reinstall Cursor Changer  
 4 : Exit  
 1 restarts Cursor Changer. This is basically what is recommended and works well in most cases.  
 2 restores the settings to their default values.  
 3 enter the Recovery Console. In the recovery console, all the commands for debugging purposes available in the main menu are available, and if used properly, will bypass the recovery menu.  
-4 exit from Recovery Menu. In other words, just shutdown.
+4 this will download the latest Cursor Changer from Cursor Changer Github and replace it with itself.
+5 exit from Recovery Menu. In other words, just shutdown.
